@@ -3,7 +3,7 @@ name: DevOps CI/CD Pipeline
 on:
   push:
     branches: [ "master" ]
-  pull-request:
+  pull_request:
     branches: [ "master" ]
 
 # Continuous Integration
